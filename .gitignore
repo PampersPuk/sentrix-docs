@@ -1,0 +1,10 @@
+node_modules/
+build/
+.docusaurus/
+.cache/
+.env
+.env.*
+*.log
+*.zip
+.DS_Store
+Thumbs.db
