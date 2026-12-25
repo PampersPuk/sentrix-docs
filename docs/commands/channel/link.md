@@ -16,8 +16,19 @@ slug: /commands/channel/link
 ## Пример
 
 ```text
-!link discord Наш Discord: discord.gg/example
+!link sentrixdemo1226 Привет, чат!
 ```
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/link.jpg').default} alt="Пример ответа SentrixCore на !link" />
+
+Список публичных команд:
+
+```text
+!links public
+```
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/links.jpg').default} alt="Пример ответа SentrixCore на !links" />
+
 
 ## Другие названия
 

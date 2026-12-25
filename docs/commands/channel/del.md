@@ -16,8 +16,11 @@ slug: /commands/channel/del
 ## Пример
 
 ```text
-!del discord
+!del sentrixdemo1226
 ```
+
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/del.jpg').default} alt="Пример ответа SentrixCore на !del" />
 
 ## Кому доступно
 

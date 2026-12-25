@@ -16,8 +16,11 @@ slug: /commands/moderation/af
 ## Пример
 
 ```text
-!af status
+!af help caps
 ```
+
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/afhelp.jpg').default} alt="Пример ответа SentrixCore на !af" />
 
 ## Кому доступно
 
