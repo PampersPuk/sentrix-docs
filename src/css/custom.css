@@ -150,4 +150,4 @@ html{overflow-x:clip}
 .navbar__link.sentrix-github-link::before{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0}
 
 .sentrix-chat-example-link{display:block;width:fit-content;max-width:100%;margin:16px 0 24px;cursor:zoom-in}
-.sentrix-chat-example{display:block;width:auto;max-width:100%;height:auto;margin:0;border:1px solid #d45a63;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.38);background:#18181b}
+.sentrix-chat-example{display:block;width:auto;max-width:100%;height:auto;margin:0;border:0;border-radius:4px;box-shadow:none;background:#18181b}

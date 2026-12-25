@@ -18,10 +18,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ## Пример
 
 ```text
-!link sentrixdemo1226 Привет, чат!
+!link тг Мой тг: https://t.me/username
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/link.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/link.jpg')} alt="Пример ответа SentrixCore на !link" /></a>
+Замените `username` на своё имя пользователя. Для вызова команды напишите `!тг`.
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/link.jpg?v=2')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/link.jpg?v=2')} alt="Пример ответа SentrixCore на !link" /></a>
 
 Список публичных команд:
 
