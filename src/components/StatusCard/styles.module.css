@@ -1,0 +1,6 @@
+.status{display:flex;flex-direction:column;gap:8px;background:transparent;padding:0}
+.label{display:flex;gap:9px;align-items:center;font-size:.9rem;font-weight:650;color:var(--ifm-font-color-base)}
+.dot{height:8px;width:8px;background:#737e86;border-radius:50%;display:inline-block;flex-shrink:0}
+.dot.online{background:#68b99d}
+.details{display:flex;gap:15px;flex-wrap:wrap;color:var(--sentrix-muted);font-size:.78rem}
+.details strong{color:var(--ifm-font-color-base)}

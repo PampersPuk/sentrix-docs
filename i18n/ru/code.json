@@ -1,0 +1,42 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Поиск",
+    "description": "theme.SearchBar.label"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Показать все результаты",
+    "description": "theme.SearchBar.seeAll"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Ничего не найдено",
+    "description": "theme.SearchBar.noResultsText"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Искать в разделе «{context}»",
+    "description": "theme.SearchBar.searchInContext"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Показать результаты в других разделах",
+    "description": "theme.SearchBar.seeAllOutsideContext"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Результаты поиска: «{query}»",
+    "description": "theme.SearchPage.existingResultsTitle"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Поиск по документации",
+    "description": "theme.SearchPage.emptyResultsTitle"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Найден 1 документ|Найдено {count} документа|Найдено {count} документов",
+    "description": "theme.SearchPage.documentsFound.plurals"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "По вашему запросу ничего не найдено",
+    "description": "theme.SearchPage.noResultsText"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "Все разделы",
+    "description": "theme.SearchPage.searchContext.everywhere"
+  }
+}
