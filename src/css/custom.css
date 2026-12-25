@@ -142,3 +142,6 @@ body{overflow-x:clip}
 .footer{padding:20px 0}
 @media(max-width:480px){.navbar__items--right{gap:5px}.navbar__link.sentrix-github-link{flex-basis:27px;width:27px;height:30px;padding:3px}.navbar__link.sentrix-github-link::before{width:21px;height:21px}}
 @media(max-width:360px){.navbar__link.sentrix-github-link{display:none}}
+
+html{overflow-x:clip}
+@media(min-width:997px){.theme-doc-toc-desktop{margin-left:6px}}
