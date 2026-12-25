@@ -28,5 +28,5 @@ slug: /commands/stream
 - [!unvips](/docs/commands/stream/unvips) — Список отложенных анвипов.
 - [!delunvip](/docs/commands/stream/delunvip) — Удалить отложенный анвип.
 - [!refreshchat](/docs/commands/stream/refreshchat) — Автообновление оверлея jChat при изменении смайлов 7TV (отправка !refreshoverlay).
-- [!statuspred](/docs/commands/stream/statuspred) — Состояние текущего прогноза Twitch и его исходов.
+- [!statuspred](/docs/commands/stream/statuspred) — Состояние текущего прогноза и его исходов.
 - [!testpred](/docs/commands/stream/testpred) — Проверка синтаксиса прогноза без его реального создания.

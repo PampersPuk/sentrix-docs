@@ -10,7 +10,7 @@ slug: /commands/stream/autog
 ## Как использовать
 
 ```text
-!autog <on|off|status> | !autog map <название в Steam/Discord> = <категория Twitch> | !autog unmap <название>
+!autog <on|off|status> | !autog map <название в Steam/Discord> = <категория трансляции> | !autog unmap <название>
 ```
 
 ## Пример

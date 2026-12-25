@@ -1,11 +1,11 @@
 ---
 title: "!bterm"
-description: "Добавить заблокированную фразу в AutoMod Twitch."
+description: "Добавить заблокированную фразу в AutoMod."
 sidebar_label: "!bterm — Добавить заблокированную фразу в AutoMod Tw"
 slug: /commands/moderation/bterm
 ---
 
-Добавить заблокированную фразу в AutoMod Twitch.
+Добавить заблокированную фразу в AutoMod.
 
 ## Как использовать
 

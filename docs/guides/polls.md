@@ -28,15 +28,15 @@ slug: /guides/polls
 ```
 
 :::note Доступ
-Создавать и завершать опросы могут модераторы и стример при наличии нужных прав Twitch.
+Создавать и завершать опросы могут модераторы и стример при наличии нужных прав на платформе.
 :::
 
 ## Результаты
 
-После завершения результаты отображаются средствами Twitch.
+После завершения результаты отображаются средствами платформы.
 
-<div className="sentrix-visual" aria-label="Опрос Twitch">
-  <div className="sentrix-visual__top"><span>Опрос Twitch</span><span className="sentrix-visual__mark" /></div>
+<div className="sentrix-visual" aria-label="Опрос">
+  <div className="sentrix-visual__top"><span>Опрос</span><span className="sentrix-visual__mark" /></div>
   <div className="sentrix-visual__canvas" />
 </div>
 
@@ -46,5 +46,5 @@ slug: /guides/polls
 - [`!delpoll`](/docs/commands/stream/delpoll)
 
 :::warning Проверьте перед использованием
-Для опросов необходимы соответствующие права и доступность функции в Twitch.
+Для опросов необходимы соответствующие права и доступность функции на платформе.
 :::

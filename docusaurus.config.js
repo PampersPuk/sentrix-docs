@@ -2,7 +2,7 @@ const {themes: prismThemes} = require('prism-react-renderer');
 
 module.exports = {
   title: 'SentrixCore',
-  tagline: 'Документация Twitch-бота',
+  tagline: 'Документация SentrixCore',
   favicon: 'img/favicon.svg',
   url: process.env.SENTRIX_SITE_URL || 'https://sentrix-matrix.ru',
   baseUrl: process.env.SENTRIX_BASE_URL || '/',
@@ -60,7 +60,14 @@ module.exports = {
     },
     footer: {
       style: 'dark',
-      copyright: `SentrixCore © ${new Date().getFullYear()}`,
+      links: [
+        {label: 'Прогнозы', to: '/docs/guides/predictions'},
+        {label: 'Права и доступ', to: '/docs/guides/access'},
+        {label: 'Ограничения', to: '/docs/limits'},
+        {label: 'Обновления', to: '/docs/updates'},
+        {label: 'Обратная связь', to: '/docs/feedback'},
+      ],
+      copyright: 'SentrixCore © 2026. Не связано с Twitch.',
     },
     prism: {
       theme: prismThemes.github,

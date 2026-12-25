@@ -10,11 +10,11 @@ slug: /commands/moderation
 
 - [!bword](/docs/commands/moderation/bword) — Добавить банворд.
 - [!mword](/docs/commands/moderation/mword) — Добавить мутворд.
-- [!bwords](/docs/commands/moderation/bwords) — Список банвордов или мутвордов: ссылка приходит вам в личные сообщения Twitch.
+- [!bwords](/docs/commands/moderation/bwords) — Список банвордов или мутвордов: ссылка приходит вам в личные сообщения на платформе.
 - [!delb](/docs/commands/moderation/delb) — Удалить банворд или мутворд.
 - [!mgroup](/docs/commands/moderation/mgroup) — Группа мутфраз: за повторные нарушения ОДНОГО человека мут растёт (по умолчанию 10m 1h 6h 1d 3d 1w 2w); свои…
 - [!mgword](/docs/commands/moderation/mgword) — Добавить или удалить мутфразы в группе: несколько фраз через пробел.
-- [!mgwords](/docs/commands/moderation/mgwords) — Список групп и их мутфраз: ссылка приходит вам в личные сообщения Twitch.
+- [!mgwords](/docs/commands/moderation/mgwords) — Список групп и их мутфраз: ссылка приходит вам в личные сообщения на платформе.
 - [!mgame](/docs/commands/moderation/mgame) — Автоматически создаёт группу мутфраз для игры.
 - [!mb](/docs/commands/moderation/mb) — Массбан: бан по фразе до 70 последних сообщений и всех новых в течение 5 минут.
 - [!m](/docs/commands/moderation/m) — Длительность: 600, 10m, 2h, 2w (число — секунды); можно писать и перед фразой, и после неё.
@@ -33,6 +33,6 @@ slug: /commands/moderation
 - [!spam](/docs/commands/moderation/spam) — Отправить текст указанное число раз (до 15).
 - [!ban](/docs/commands/moderation/ban) — Забанить пользователя.
 - [!mute](/docs/commands/moderation/mute) — Замутить пользователя на указанное время.
-- [!bterm](/docs/commands/moderation/bterm) — Добавить заблокированную фразу в AutoMod Twitch.
+- [!bterm](/docs/commands/moderation/bterm) — Добавить заблокированную фразу в AutoMod.
 - [!unbanall](/docs/commands/moderation/unbanall) — Снять бан со всех забаненных пользователей канала (таймауты не затрагиваются).
 - [!mode](/docs/commands/moderation/mode) — Режимы чата одной командой с автооткатом: настройки чата сами вернутся через заданное время (по умолчанию 15 минут).

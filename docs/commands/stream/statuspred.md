@@ -1,11 +1,11 @@
 ---
 title: "!statuspred"
-description: "Состояние текущего прогноза Twitch и его исходов."
-sidebar_label: "!statuspred — Состояние текущего прогноза Twitch и его ис"
+description: "Состояние текущего прогноза и его исходов."
+sidebar_label: "!statuspred — Состояние текущего прогноза и его ис"
 slug: /commands/stream/statuspred
 ---
 
-Состояние текущего прогноза Twitch и его исходов.
+Состояние текущего прогноза и его исходов.
 
 ## Как использовать
 

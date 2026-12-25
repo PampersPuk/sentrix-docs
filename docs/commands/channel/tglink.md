@@ -1,11 +1,11 @@
 ---
 title: "!tglink"
-description: "Привязать аккаунт модератора Twitch к Telegram по выданному коду."
-sidebar_label: "!tglink — Привязать аккаунт модератора Twitch к Teleg"
+description: "Привязать аккаунт модератора к Telegram по выданному коду."
+sidebar_label: "!tglink — Привязать аккаунт модератора к Teleg"
 slug: /commands/channel/tglink
 ---
 
-Привязать аккаунт модератора Twitch к Telegram по выданному коду.
+Привязать аккаунт модератора к Telegram по выданному коду.
 
 ## Как использовать
 

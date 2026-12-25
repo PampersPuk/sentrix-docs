@@ -1,11 +1,11 @@
 ---
 title: "!tgunlink"
-description: "Отвязать аккаунт Twitch от Telegram."
-sidebar_label: "!tgunlink — Отвязать аккаунт Twitch от Telegram."
+description: "Отвязать аккаунт канала от Telegram."
+sidebar_label: "!tgunlink — Отвязать аккаунт канала от Telegram."
 slug: /commands/channel/tgunlink
 ---
 
-Отвязать аккаунт Twitch от Telegram.
+Отвязать аккаунт канала от Telegram.
 
 ## Как использовать
 

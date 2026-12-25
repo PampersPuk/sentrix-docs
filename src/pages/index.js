@@ -1,7 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
-import StatusCard from '../components/StatusCard';
 import styles from './index.module.css';
 
 const features = [
@@ -15,28 +14,16 @@ const features = [
 
 export default function Home() {
   return (
-    <Layout title="Документация" description="Руководства и команды Twitch-бота SentrixCore">
+    <Layout title="Документация" description="Руководства и команды SentrixCore">
       <main className={styles.main}>
         <section className={styles.hero}>
           <div className={styles.intro}>
-            <p className={styles.eyebrow}>Twitch-бот SentrixCore</p>
             <h1>Документация<br/>Sentrix<span>Core</span></h1>
             <p className={styles.lead}>Настраивайте команды, модерируйте чат и управляйте интерактивами своего канала. Все инструкции и синтаксис в одном месте.</p>
             <div className={styles.actions}>
               <Link className={styles.primary} to="/docs/start">Начать работу <span aria-hidden="true">→</span></Link>
-              <Link className={styles.secondary} to="/docs/commands">Все команды</Link>
             </div>
           </div>
-          <aside className={styles.quick} aria-label="Быстрый старт">
-            <h2>Быстрый старт</h2>
-            <p>Подключите бота к каналу и проверьте доступные команды.</p>
-            <div className={styles.example}>
-              <code>!help</code>
-              <span>Список доступных команд</span>
-            </div>
-            <Link className={styles.quickLink} to="https://api.nightsentinel.ru/auth/streamer">Подключить бота <span aria-hidden="true">↗</span></Link>
-            <div className={styles.statusWrap}><StatusCard/></div>
-          </aside>
         </section>
 
         <section className={styles.content} aria-label="Разделы документации">
@@ -51,13 +38,6 @@ export default function Home() {
                 <p>{item.description}</p>
               </Link>
             ))}
-          </div>
-          <div className={styles.more}>
-            <Link to="/docs/guides/predictions">Прогнозы</Link>
-            <Link to="/docs/guides/access">Права и доступ</Link>
-            <Link to="/docs/limits">Ограничения</Link>
-            <Link to="/docs/updates">Обновления</Link>
-            <Link to="/docs/feedback">Обратная связь</Link>
           </div>
         </section>
       </main>
