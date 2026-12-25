@@ -120,11 +120,25 @@ body{overflow-x:clip}
 .theme-doc-markdown .alert [class*="admonitionHeading"]{text-transform:none;font-weight:700;letter-spacing:0;font-size:.95rem}
 .menu__link--active:not(.menu__link--sublist){box-shadow:inset 3px 0 var(--ifm-color-primary)}
 .table-of-contents__link--active{border-left:2px solid var(--ifm-color-primary);padding-left:9px;margin-left:-11px}
-.footer{padding:26px 0 23px}
-.footer__links{margin:0 0 12px!important;text-align:center}
-.footer__links .footer__links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:9px 23px;margin:0!important}
-.footer__link-item{font-size:.88rem;font-weight:500;color:var(--sentrix-muted)}
-.footer__link-item:hover{color:var(--ifm-color-primary)}
-.footer__link-separator{display:none}
 .footer__copyright{font-size:.83rem;color:#92929e}
-@media(max-width:600px){.footer__links .footer__links{gap:10px 19px}}
+
+:root{color-scheme:dark;scrollbar-color:#45454f #101014;scrollbar-width:thin}
+*{scrollbar-color:#45454f transparent;scrollbar-width:thin}
+@supports selector(::-webkit-scrollbar){
+  :root,*{scrollbar-color:auto;scrollbar-width:auto}
+  ::-webkit-scrollbar{width:9px;height:9px}
+  ::-webkit-scrollbar-track{background:transparent}
+  ::-webkit-scrollbar-thumb{background:#45454f;border:2px solid #101014;border-radius:8px}
+  ::-webkit-scrollbar-thumb:hover{background:#666678}
+  ::-webkit-scrollbar-button{display:none;width:0;height:0}
+  ::-webkit-scrollbar-corner{background:#101014}
+  .theme-doc-sidebar-container nav.menu{scrollbar-color:auto;scrollbar-width:auto}
+}
+.navbar__items--right{gap:12px}
+.navbar__link.sentrix-github-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 34px;width:34px;height:34px;padding:5px;font-size:0;color:#e6e6ec;border-radius:6px;transition:color .15s,background-color .15s}
+.navbar__link.sentrix-github-link::before{content:"";display:block;width:24px;height:24px;background:currentColor;mask:url('../../static/img/github.svg') center/contain no-repeat}
+.navbar__link.sentrix-github-link svg{display:none}
+.navbar__link.sentrix-github-link:hover{color:var(--ifm-color-primary);background:var(--sentrix-panel-hover)}
+.footer{padding:20px 0}
+@media(max-width:480px){.navbar__items--right{gap:5px}.navbar__link.sentrix-github-link{flex-basis:27px;width:27px;height:30px;padding:3px}.navbar__link.sentrix-github-link::before{width:21px;height:21px}}
+@media(max-width:360px){.navbar__link.sentrix-github-link{display:none}}

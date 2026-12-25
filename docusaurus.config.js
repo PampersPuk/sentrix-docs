@@ -56,17 +56,13 @@ module.exports = {
         alt: 'SentrixCore',
         src: 'img/logo.svg',
       },
-      items: [],
+      items: [
+        {type: 'search', position: 'right'},
+        {href: 'https://github.com/PampersPuk', label: 'GitHub', position: 'right', className: 'sentrix-github-link', 'aria-label': 'GitHub профиля PampersPuk'},
+      ],
     },
     footer: {
       style: 'dark',
-      links: [
-        {label: 'Прогнозы', to: '/docs/guides/predictions'},
-        {label: 'Права и доступ', to: '/docs/guides/access'},
-        {label: 'Ограничения', to: '/docs/limits'},
-        {label: 'Обновления', to: '/docs/updates'},
-        {label: 'Обратная связь', to: '/docs/feedback'},
-      ],
       copyright: 'SentrixCore © 2026. Не связано с Twitch.',
     },
     prism: {
