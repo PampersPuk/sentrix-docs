@@ -19,6 +19,9 @@ slug: /commands/stream/statuspred
 !statuspred
 ```
 
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/statuspred.jpg').default} alt="Пример ответа SentrixCore на !statuspred" />
+
 ## Кому доступно
 
 Модераторы и стример

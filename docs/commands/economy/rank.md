@@ -16,8 +16,11 @@ slug: /commands/economy/rank
 ## Пример
 
 ```text
-!rank
+!rank here
 ```
+
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/rank.jpg').default} alt="Пример ответа SentrixCore на !rank" />
 
 ## Другие названия
 

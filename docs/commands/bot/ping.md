@@ -19,6 +19,9 @@ slug: /commands/bot/ping
 !ping
 ```
 
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/ping.jpg').default} alt="Пример ответа SentrixCore на !ping" />
+
 ## Кому доступно
 
 Для всех

@@ -19,6 +19,9 @@ slug: /commands/bot/help
 !help timer
 ```
 
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/help.jpg').default} alt="Пример ответа SentrixCore на !help" />
+
 ## Кому доступно
 
 Для всех

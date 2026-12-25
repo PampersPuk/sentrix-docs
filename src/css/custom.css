@@ -148,3 +148,5 @@ html{overflow-x:clip}
 
 .navbar__link.sentrix-github-link{position:relative;line-height:1;text-indent:0}
 .navbar__link.sentrix-github-link::before{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0}
+
+.sentrix-chat-example{display:block;width:auto;max-width:100%;height:auto;margin:18px 0 26px;border:1px solid #393944;border-radius:8px;box-shadow:0 10px 24px rgba(0,0,0,.42);background:#18181b}

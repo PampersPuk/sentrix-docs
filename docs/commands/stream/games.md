@@ -19,6 +19,9 @@ slug: /commands/stream/games
 !games
 ```
 
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/games.jpg').default} alt="Пример ответа SentrixCore на !games" />
+
 ## Кому доступно
 
 Для всех

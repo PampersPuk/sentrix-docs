@@ -19,6 +19,9 @@ slug: /commands/economy/points
 !points
 ```
 
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/points.jpg').default} alt="Пример ответа SentrixCore на !points" />
+
 ## Кому доступно
 
 Для всех

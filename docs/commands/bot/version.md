@@ -19,6 +19,9 @@ slug: /commands/bot/version
 !version
 ```
 
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/version.jpg').default} alt="Пример ответа SentrixCore на !version" />
+
 ## Кому доступно
 
 Для всех

@@ -19,6 +19,9 @@ slug: /commands/channel/timers
 !timers online
 ```
 
+
+<img className="sentrix-chat-example" src={require('@site/static/img/examples/timers.jpg').default} alt="Пример ответа SentrixCore на !timers" />
+
 ## Кому доступно
 
 Модераторы и стример
