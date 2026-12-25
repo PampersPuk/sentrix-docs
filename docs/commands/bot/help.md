@@ -5,6 +5,8 @@ sidebar_label: "!help — Без аргументов — список кома�
 slug: /commands/bot/help
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Без аргументов — список команд. С аргументом — описание команды бота, элиаса категории или пользовательской команды (элиасы, кд, таймер).
 
 ## Как использовать
@@ -20,7 +22,7 @@ slug: /commands/bot/help
 ```
 
 
-<img className="sentrix-chat-example" src={require('@site/static/img/examples/help.jpg').default} alt="Пример ответа SentrixCore на !help" />
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/help.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/help.jpg')} alt="Пример ответа SentrixCore на !help" /></a>
 
 ## Кому доступно
 

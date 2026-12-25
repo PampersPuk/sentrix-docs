@@ -5,6 +5,8 @@ sidebar_label: "!points — Сколько баллов у вас или у др
 slug: /commands/economy/points
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Сколько баллов у вас или у другого пользователя и место в топе. Ответ вида «Ник имеет 500 баллов, место в топе: 12/340 🙂». Новые участники начинают с 500 баллами (меняется: !economy start &lt;число&gt;).
 
 ## Как использовать
@@ -20,7 +22,7 @@ slug: /commands/economy/points
 ```
 
 
-<img className="sentrix-chat-example" src={require('@site/static/img/examples/points.jpg').default} alt="Пример ответа SentrixCore на !points" />
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/points.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/points.jpg')} alt="Пример ответа SentrixCore на !points" /></a>
 
 ## Кому доступно
 

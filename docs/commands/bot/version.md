@@ -5,6 +5,8 @@ sidebar_label: "!version — Какая версия бота запущена, 
 slug: /commands/bot/version
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Какая версия бота запущена, сколько он работает и версия Node. Помогает проверить, что новый архив установился.
 
 ## Как использовать
@@ -20,7 +22,7 @@ slug: /commands/bot/version
 ```
 
 
-<img className="sentrix-chat-example" src={require('@site/static/img/examples/version.jpg').default} alt="Пример ответа SentrixCore на !version" />
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/version.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/version.jpg')} alt="Пример ответа SentrixCore на !version" /></a>
 
 ## Кому доступно
 
