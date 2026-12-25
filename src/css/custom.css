@@ -94,3 +94,18 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 @media(max-width:996px){:root{--ifm-navbar-height:60px}.navbar__logo,.navbar__logo img{width:32px;height:32px}.navbar__inner{padding:0 16px}.navbar__search-input{min-width:0;width:130px}.navbar-sidebar{background:#131619}}
 @media(max-width:480px){.navbar__brand{font-size:1.05rem}.navbar__search-input{width:105px}.theme-doc-markdown h1{font-size:2rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.menu__link--sublist-caret::after,.menu__caret::before{transition:none!important}}
+
+/* Search: keep selected results readable on the dark surface. */
+.navbar [role="option"][aria-selected="true"]{
+  background:#263b41!important;
+  box-shadow:inset 2px 0 var(--ifm-color-primary);
+  color:#e7f2f3!important;
+}
+.navbar [role="option"][aria-selected="true"] :is([class*="hit"],mark,svg){
+  color:#e7f2f3!important;
+}
+.navbar [role="option"][aria-selected="true"] mark{
+  color:#b8dfe2!important;
+}
+body{overflow-x:clip}
+@media(max-width:420px){main [class*="intro_"] h1{font-size:clamp(2rem,9vw,2.4rem)}}
