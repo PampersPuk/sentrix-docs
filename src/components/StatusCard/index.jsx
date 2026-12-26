@@ -13,7 +13,6 @@ function formatUptime(seconds) {
 
 export default function StatusCard() {
   const [status, setStatus] = useState(null);
-  const [checked, setChecked] = useState(false);
   const snapshotUrl = useBaseUrl('/status.json');
 
   useEffect(() => {
@@ -23,7 +22,7 @@ export default function StatusCard() {
         const response = await fetch(API_URL, {cache: 'no-store', signal: AbortSignal.timeout(8000)});
         if (!response.ok) throw new Error('Status unavailable');
         const result = await response.json();
-        if (active) { setStatus(result && typeof result.online === 'boolean' ? result : null); setChecked(true); }
+        if (active) { setStatus(result && typeof result.online === 'boolean' ? result : null); }
       } catch {
         const snapshot = await fetch(snapshotUrl, {cache: 'no-store', signal: AbortSignal.timeout(8000)})
           .then((response) => response.ok ? response.json() : null)
@@ -31,7 +30,7 @@ export default function StatusCard() {
         const snapshotValid = typeof snapshot?.online === 'boolean' &&
           Number.isInteger(snapshot.channelCount) && snapshot.channelCount >= 0 &&
           Number.isFinite(Date.parse(snapshot.checkedAt));
-        if (active) { setStatus(snapshotValid ? {...snapshot, snapshot: true} : null); setChecked(true); }
+        if (active) { setStatus(snapshotValid ? {...snapshot, snapshot: true} : null); }
       }
     }
     load();
@@ -43,9 +42,7 @@ export default function StatusCard() {
   }, [snapshotUrl]);
 
   const online = status?.online === true;
-  const label = !checked ? 'Проверяем статус…' : !status ? 'Статус недоступен' :
-    status.snapshot ? (online ? 'Бот работал' : 'Бот был не в сети') :
-    online ? 'Бот работает' : 'Бот не в сети';
+  const label = !status || status.snapshot ? 'Неизвестно' : online ? 'Активен' : 'Не активен';
   return (
     <section className={styles.status} aria-label="Статус SentrixCore" aria-live="polite">
       <div className={styles.label}>
