@@ -4,3 +4,5 @@
 .dot.online{background:#68b99d}
 .details{display:flex;gap:15px;flex-wrap:wrap;color:var(--sentrix-muted);font-size:.78rem}
 .details strong{color:var(--ifm-font-color-base)}
+
+.snapshot{color:var(--sentrix-muted);font-size:.72rem}

@@ -39,7 +39,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .navbar__brand{font-size:1.18rem;font-weight:750;letter-spacing:-.02em}
 .navbar__logo,.navbar__logo img{width:37px;height:37px;object-fit:contain}
 .navbar__search,.navbar__items--right{margin-left:auto}
-.navbar__search-input{min-width:215px;font-size:.9rem;background-color:#1c1c23;border:1px solid var(--sentrix-line);border-radius:7px}
+.navbar__search-input{min-width:215px;font-size:.9rem;background-color:#1c1c23;border:1px solid var(--sentrix-line);border-radius:7px;transition:background-color .17s ease,border-color .17s ease,box-shadow .17s ease}
+.navbar__search:hover .navbar__search-input{background-color:#24242d;border-color:#747ea9}
+.navbar__search .navbar__search-input:focus{background-color:#24242d;border-color:var(--ifm-color-primary);box-shadow:0 0 0 2px rgba(152,168,248,.15)}
 .theme-doc-sidebar-container{width:var(--doc-sidebar-width)!important;flex:0 0 var(--doc-sidebar-width)!important;max-width:var(--doc-sidebar-width)!important;border-right:1px solid var(--sentrix-line)!important;background:#15151a}
 .menu{padding:9px 10px 24px!important}
 .menu__link{font-size:.91rem;font-weight:560;line-height:1.45;padding:9px 10px!important;border-radius:5px;overflow-wrap:break-word}
