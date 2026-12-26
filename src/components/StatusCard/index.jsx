@@ -2,7 +2,7 @@ import React, {useEffect, useState} from 'react';
 import styles from './styles.module.css';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
-const API_URL = 'https://api.nightsentinel.ru/api/status';
+const API_URL = 'https://api.sentrix-matrix.ru/api/status';
 
 function formatUptime(seconds) {
   const duration = Math.max(0, Math.floor(Number(seconds) || 0));

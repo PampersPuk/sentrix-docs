@@ -14,7 +14,7 @@ const section = (doc, heading, label) => ({
 module.exports = {
   documentation: [
     'start',
-    {type: 'link', label: 'Добавить бота', href: 'https://api.nightsentinel.ru/auth/streamer'},
+    {type: 'link', label: 'Добавить бота', href: 'https://api.sentrix-matrix.ru/auth/streamer'},
     'commands/index',
     {type: 'html', value: '<span class="sentrix-nav-section">РАЗДЕЛЫ</span>'},
     group('Свои команды', [

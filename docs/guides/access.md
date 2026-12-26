@@ -17,7 +17,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Пройдите авторизацию на платформе для SentrixCore.
 
 ```text
-https://api.nightsentinel.ru/auth/streamer
+https://api.sentrix-matrix.ru/auth/streamer
 ```
 
 ## Проверить команду

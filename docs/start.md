@@ -8,7 +8,7 @@ SentrixCore помогает управлять чатом, проводить �
 
 ## Подключение бота
 
-1. [Откройте подключение SentrixCore](https://api.nightsentinel.ru/auth/streamer).
+1. [Откройте подключение SentrixCore](https://api.sentrix-matrix.ru/auth/streamer).
 2. Войдите в аккаунт канала и подтвердите запрашиваемые разрешения.
 3. Вернитесь в чат канала и проверьте доступные команды через `!help`.
 
