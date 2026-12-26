@@ -28,6 +28,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Список поможет проверить, какие команды уже существуют на канале.
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/links.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/links.jpg')} alt="Пример ответа SentrixCore на !links" /></a>
+
 ## Добавить другое название
 
 Алиас позволяет вызывать одну и ту же команду по нескольким именам.
@@ -38,6 +40,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 Алиас становится дополнительным названием указанной команды.
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/alias.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/alias.jpg')} alt="Пример ответа SentrixCore на !alias" /></a>
+
 ## Ограничить доступ
 
 Если команда предназначена только модераторам, настройте её доступ.
@@ -47,6 +51,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```
 
 Вернуть обычный доступ можно с помощью `!private <команда> off`.
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/private.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/private.jpg')} alt="Пример ответа SentrixCore на !private" /></a>
 
 :::note Доступ
 Создание, удаление и изменение команд доступно стримеру и модераторам с соответствующими правами.

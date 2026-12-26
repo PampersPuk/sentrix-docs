@@ -4,6 +4,8 @@ sidebar_label: Антифлуд
 slug: /guides/antiflood
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Антифлуд помогает автоматически ограничивать повторяющиеся сообщения, слишком частую отправку текста и другие нарушения. Настройки задаются отдельно для каждого канала. Управлять ими может стример или модератор.
 
 
@@ -51,6 +53,8 @@ slug: /guides/antiflood
 
 После обнаружения нарушения бот применяет настроенное временное ограничение. Актуальные лимиты можно посмотреть через `!timeouts`.
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/timeouts.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/timeouts.jpg')} alt="Пример ответа SentrixCore на !timeouts" /></a>
+
 ## Настроить ссылки и слова
 
 ```text
@@ -75,6 +79,8 @@ slug: /guides/antiflood
 ```text
 !af help
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/afhelp.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/afhelp.jpg')} alt="Пример ответа SentrixCore на !af" /></a>
 
 :::warning Проверьте перед использованием
 Слишком строгая фильтрация может затронуть обычные сообщения зрителей. Начните с мягких ограничений.

@@ -4,6 +4,8 @@ sidebar_label: Прогнозы
 slug: /guides/predictions
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Для работы с прогнозами нужны соответствующие разрешения платформы.
 
 
@@ -21,6 +23,8 @@ slug: /guides/predictions
 
 Команда проверяет синтаксис и не создаёт прогноз.
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/testpred.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/testpred.jpg')} alt="Пример ответа SentrixCore на !testpred" /></a>
+
 ## Проверить состояние
 
 Модератор или стример может запросить состояние текущего прогноза и его исходов.
@@ -28,6 +32,8 @@ slug: /guides/predictions
 ```text
 !statuspred
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/statuspred.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/statuspred.jpg')} alt="Пример ответа SentrixCore на !statuspred" /></a>
 
 Фактическая доступность зависит от платформы и разрешений канала.
 

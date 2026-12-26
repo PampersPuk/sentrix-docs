@@ -3,6 +3,8 @@ title: Таймеры
 slug: /guides/timers
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Таймеры автоматически отправляют заданные сообщения в чат. Интервал и условия отправки определяются настройками команды.
 
 
@@ -18,6 +20,8 @@ slug: /guides/timers
 !timer <команда> <интервал в минутах> <кол-во сообщений бота>
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/timer.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/timer.jpg')} alt="Пример ответа SentrixCore на !timer" /></a>
+
 ## Посмотреть таймеры {#manage}
 
 Проверьте, какие таймеры включены и с каким режимом работают.
@@ -25,6 +29,8 @@ slug: /guides/timers
 ```text
 !timers
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/timers-live.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/timers-live.jpg')} alt="Пример ответа SentrixCore на !timers" /></a>
 
 ## Изменить режим
 
@@ -41,6 +47,8 @@ slug: /guides/timers
 ```text
 !delt <команда>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/delt.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/delt.jpg')} alt="Пример ответа SentrixCore на !delt" /></a>
 
 :::warning Проверьте перед использованием
 Не выбирайте слишком короткие интервалы — автоматические сообщения могут мешать чату.

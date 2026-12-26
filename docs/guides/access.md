@@ -3,6 +3,8 @@ title: Доступ и роли
 slug: /guides/access
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Некоторые действия может выполнять только стример, модератор или редактор бота. Права на платформе и права SentrixCore могут отличаться.
 
 
@@ -25,6 +27,8 @@ https://api.nightsentinel.ru/auth/streamer
 ```text
 !help <команда>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/help.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/help.jpg')} alt="Пример ответа SentrixCore на !help" /></a>
 
 ## Связать Telegram
 

@@ -5,6 +5,8 @@ sidebar_label: "!trusts — Список доверенных пользоват
 slug: /commands/access/trusts
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Список доверенных пользователей.
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/access/trusts
 ```text
 !trusts
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/trusts.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/trusts.jpg')} alt="Пример ответа SentrixCore на !trusts" /></a>
 
 ## Кому доступно
 

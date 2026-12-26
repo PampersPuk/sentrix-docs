@@ -5,6 +5,8 @@ sidebar_label: "!alias — Дополнительные названия для 
 slug: /commands/channel/alias
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Дополнительные названия для команды.
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/channel/alias
 ```text
 !alias <команда> <add|del> <элиасы через пробел>
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/alias.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/alias.jpg')} alt="Пример ответа SentrixCore на !alias" /></a>
 
 ## Другие названия
 

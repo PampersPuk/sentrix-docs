@@ -4,6 +4,8 @@ sidebar_label: Баллы зрителей
 slug: /guides/points
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Зрители могут получать баллы, сравнивать результаты и тратить их на игры или платные команды. Настройки баллов зависят от конкретного канала.
 
 
@@ -16,6 +18,8 @@ slug: /guides/points
 ```text
 !points
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/points.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/points.jpg')} alt="Пример ответа SentrixCore на !points" /></a>
 
 Чтобы посмотреть баланс другого зрителя, используйте `!points <ник>`.
 
@@ -32,6 +36,8 @@ slug: /guides/points
 ```
 
 Своё место можно узнать через `!rank`.
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/rank.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/rank.jpg')} alt="Пример ответа SentrixCore на !rank" /></a>
 
 ## Получить ежедневный бонус
 
