@@ -13,10 +13,10 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Придумайте короткое название и укажите ответ, который бот должен отправлять в чат.
 
 ```text
-!link тг Мой тг: https://t.me/username
+!link discord Наш Discord: discord.gg/example
 ```
 
-Замените `username` на своё имя пользователя в Telegram. После создания зрители смогут вызвать команду `!тг`.
+После создания зрители смогут вызвать команду по её названию.
 
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/link.jpg?v=2')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/link.jpg?v=2')} alt="Создание и вызов команды !тг" /></a>
 
@@ -33,20 +33,20 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Алиас позволяет вызывать одну и ту же команду по нескольким именам.
 
 ```text
-!alias тг add telegram
+!alias discord add dc
 ```
 
-В этом примере `telegram` становится дополнительным названием команды `тг`.
+В этом примере `dc` становится дополнительным названием команды `discord`.
 
 ## Ограничить доступ
 
 Если команда предназначена только модераторам, настройте её доступ.
 
 ```text
-!private тг on
+!private discord on
 ```
 
-Вернуть обычный доступ можно с помощью `!private тг off`.
+Вернуть обычный доступ можно с помощью `!private discord off`.
 
 :::note Доступ
 Создание, удаление и изменение команд доступно стримеру и модераторам с соответствующими правами.
@@ -55,7 +55,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ## Удалить команду
 
 ```text
-!del тг
+!del discord
 ```
 
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/del.jpg?v=2')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/del.jpg?v=2')} alt="Удаление команды !тг" /></a>

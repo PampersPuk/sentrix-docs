@@ -18,9 +18,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ## Пример
 
 ```text
-!af help caps
+!af status
 ```
-
 
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/afhelp.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/afhelp.jpg')} alt="Пример ответа SentrixCore на !af" /></a>
 

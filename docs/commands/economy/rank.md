@@ -18,9 +18,8 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ## Пример
 
 ```text
-!rank here
+!rank
 ```
-
 
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/rank.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/rank.jpg')} alt="Пример ответа SentrixCore на !rank" /></a>
 
