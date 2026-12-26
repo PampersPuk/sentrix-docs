@@ -19,7 +19,13 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !af on
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/af-on.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/af-on.jpg')} alt="Ответ SentrixCore на !af on" /></a>
+
 Чтобы выключить фильтр, используйте `!af off`. Проверить активные настройки можно через `!af status`.
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/af-off.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/af-off.jpg')} alt="Ответ SentrixCore на !af off" /></a>
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/af-status.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/af-status.jpg')} alt="Ответ SentrixCore на !af status" /></a>
 
 ## Выбрать уровень проверки
 

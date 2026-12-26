@@ -17,6 +17,12 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## Пример
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/af-on.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/af-on.jpg')} alt="Ответ SentrixCore на !af on" /></a>
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/af-status.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/af-status.jpg')} alt="Ответ SentrixCore на !af status" /></a>
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/af-off.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/af-off.jpg')} alt="Ответ SentrixCore на !af off" /></a>
+
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/afhelp.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/afhelp.jpg')} alt="Пример ответа SentrixCore на !af" /></a>
 
 ## Кому доступно

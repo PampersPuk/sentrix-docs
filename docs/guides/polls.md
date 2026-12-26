@@ -3,6 +3,8 @@ title: Опросы
 slug: /guides/polls
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Опрос помогает быстро узнать мнение зрителей во время трансляции.
 
 
@@ -14,6 +16,10 @@ slug: /guides/polls
 ```text
 !poll <длительность> <заголовок> / <вариант> / <вариант>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/poll.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/poll.jpg')} alt="Создание опроса командой !poll" /></a>
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/poll-widget.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/poll-widget.jpg')} alt="Опрос в чате" /></a>
 
 Если время не указано, используется 60 секунд; варианты по умолчанию — «Да» и «Нет».
 
@@ -27,6 +33,8 @@ slug: /guides/polls
 !delpoll
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/delpoll.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/delpoll.jpg')} alt="Удаление опроса командой !delpoll" /></a>
+
 :::note Доступ
 Создавать и завершать опросы могут модераторы и стример при наличии нужных прав на платформе.
 :::
@@ -35,10 +43,7 @@ slug: /guides/polls
 
 После завершения результаты отображаются средствами платформы.
 
-<div className="sentrix-visual" aria-label="Опрос">
-  <div className="sentrix-visual__top"><span>Опрос</span><span className="sentrix-visual__mark" /></div>
-  <div className="sentrix-visual__canvas" />
-</div>
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/poll-result.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/poll-result.jpg')} alt="Завершённый опрос" /></a>
 
 ## Команды этого раздела
 

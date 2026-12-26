@@ -43,7 +43,7 @@ export default function StatusCard() {
         <span>{label}</span>
       </div>
       <div className={styles.details}>
-        <span>Каналов: <strong>{status && Number.isFinite(Number(status.channelCount)) ? status.channelCount : '—'}</strong></span>
+        <span>Каналов: <strong>{Number.isInteger(status?.channelCount) && status.channelCount >= 0 ? status.channelCount : '—'}</strong></span>
         <span>Аптайм: <strong>{online ? formatUptime(status.uptimeSeconds) : '—'}</strong></span>
       </div>
     </section>

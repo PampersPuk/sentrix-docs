@@ -31,8 +31,6 @@ GitHub Actions автоматически собирает сайт из вет�
 SENTRIX_SITE_URL=https://pamperspuk.github.io SENTRIX_BASE_URL=/sentrix-docs/ npm run build
 ```
 
-При будущем подключении собственного домена нужно изменить переменные репозитория (Actions variables):
-- SENTRIX_SITE_URL: https://sentrix-matrix.ru
-- SENTRIX_BASE_URL: /
+Сборка автоматически получает адрес и базовый путь из настроек GitHub Pages. Собственный домен настраивается в Settings → Pages, без добавления его в исходники.
 
 Код бота, токены и закрытые данные не входят в этот репозиторий. Статус и авторизация обращаются к существующему API; на тестовом домене статус может быть ограничен политикой CORS.

@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import StatusCard from '../components/StatusCard';
 import styles from './index.module.css';
 
 const features = [
@@ -23,6 +24,7 @@ export default function Home() {
             <div className={styles.actions}>
               <Link className={styles.primary} to="/docs/start">Начать работу <span aria-hidden="true">→</span></Link>
             </div>
+            <div className={styles.statusWrap}><StatusCard/></div>
           </div>
         </section>
 
