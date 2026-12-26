@@ -13,12 +13,6 @@ slug: /commands/access/mgaccess
 !mgaccess [канал] <on|off>
 ```
 
-## Пример
-
-```text
-!mgaccess example_channel on
-```
-
 ## Кому доступно
 
 Владелец бота

@@ -13,12 +13,6 @@ slug: /commands/bot/deny
 !deny <канал>
 ```
 
-## Пример
-
-```text
-!deny example_channel
-```
-
 ## Кому доступно
 
 Владелец бота

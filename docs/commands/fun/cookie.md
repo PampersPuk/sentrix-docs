@@ -13,12 +13,6 @@ slug: /commands/fun/cookie
 !cookie
 ```
 
-## Пример
-
-```text
-!cookie
-```
-
 ## Кому доступно
 
 Для всех

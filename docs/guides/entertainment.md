@@ -10,13 +10,13 @@ slug: /guides/entertainment
 ## Бросить кубик
 
 ```text
-!roll 2d6
+!roll [N | NdM]
 ```
 
 ## Выбрать вариант
 
 ```text
-!choose фильм / игра / музыка
+!choose <вариант | вариант | вариант>
 ```
 
 ## Подбросить монетку
@@ -28,7 +28,7 @@ slug: /guides/entertainment
 ## Напоминание
 
 ```text
-!remind 10m проверить награды
+!remind <ник|me> [in <время>] <текст>
 ```
 
 :::tip Ещё команды

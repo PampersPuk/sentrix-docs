@@ -13,12 +13,6 @@ slug: /commands/access/shortcut
 !shortcut new <имя> <действия> | del <имя> | list | allow|deny [канал]
 ```
 
-## Пример
-
-```text
-!shortcut new охрана slow:10 emote
-```
-
 ## Кому доступно
 
 Владелец бота

@@ -13,12 +13,6 @@ slug: /commands/stream/unvip
 !unvip <ник> [in|add|on <время>] [offline]
 ```
 
-## Пример
-
-```text
-!unvip viewer in 1d
-```
-
 ## Кому доступно
 
 Модераторы и стример

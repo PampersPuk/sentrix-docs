@@ -13,12 +13,6 @@ slug: /commands/channel/offline
 !offline <команда> <on|off>
 ```
 
-## Пример
-
-```text
-!offline discord on
-```
-
 ## Кому доступно
 
 Модераторы и стример

@@ -13,12 +13,6 @@ slug: /commands/stream/addg
 !addg <элиас> <название категории>
 ```
 
-## Пример
-
-```text
-!addg mc Minecraft
-```
-
 ## Кому доступно
 
 Модераторы и стример

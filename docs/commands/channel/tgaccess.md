@@ -13,12 +13,6 @@ slug: /commands/channel/tgaccess
 !tgaccess [канал] <on|off>
 ```
 
-## Пример
-
-```text
-!tgaccess example_channel on
-```
-
 ## Кому доступно
 
 Владелец бота

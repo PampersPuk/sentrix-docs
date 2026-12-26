@@ -13,12 +13,6 @@ slug: /commands/economy/economy
 !economy <on|off|name|start|rate|daily|cooldown|live>
 ```
 
-## Пример
-
-```text
-!economy rate 5
-```
-
 ## Кому доступно
 
 Модераторы и стример

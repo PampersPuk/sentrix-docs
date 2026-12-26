@@ -13,12 +13,6 @@ slug: /commands/stream/delpoll
 !delpoll
 ```
 
-## Пример
-
-```text
-!delpoll
-```
-
 ## Другие названия
 
 `!endpoll`

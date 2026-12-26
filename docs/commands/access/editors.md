@@ -13,12 +13,6 @@ slug: /commands/access/editors
 !editors
 ```
 
-## Пример
-
-```text
-!editors
-```
-
 ## Кому доступно
 
 Модераторы и стример

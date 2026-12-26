@@ -13,12 +13,6 @@ slug: /commands/economy/duel
 !duel <ник> <ставка> | !accept
 ```
 
-## Пример
-
-```text
-!duel viewer 100
-```
-
 ## Другие названия
 
 `!accept`

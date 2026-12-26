@@ -13,12 +13,6 @@ slug: /commands/moderation/requests
 !requests
 ```
 
-## Пример
-
-```text
-!requests
-```
-
 ## Кому доступно
 
 Модераторы и стример

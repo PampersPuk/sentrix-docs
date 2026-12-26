@@ -13,12 +13,6 @@ slug: /commands/moderation/delb
 !delb <фраза> | !delm <фраза>
 ```
 
-## Пример
-
-```text
-!delb запрещённая_фраза
-```
-
 ## Другие названия
 
 `!delm`

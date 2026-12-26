@@ -13,12 +13,6 @@ slug: /commands/economy/addpoints
 !addpoints <ник> <число> | !removepoints ... | !setpoints ...
 ```
 
-## Пример
-
-```text
-!addpoints viewer 100
-```
-
 ## Другие названия
 
 `!removepoints, !setpoints`

@@ -13,12 +13,6 @@ slug: /commands/economy/slots
 !slots <ставка | all> | !slots <on|off|online|offline|always|status>
 ```
 
-## Пример
-
-```text
-!slots 100
-```
-
 ## Кому доступно
 
 Для всех

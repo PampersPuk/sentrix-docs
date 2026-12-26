@@ -13,12 +13,6 @@ slug: /commands/fun/coin
 !coin
 ```
 
-## Пример
-
-```text
-!coin
-```
-
 ## Кому доступно
 
 Для всех

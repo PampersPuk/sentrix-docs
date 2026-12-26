@@ -17,11 +17,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## Пример
 
-```text
-!version
-```
-
-
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/version.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/version.jpg')} alt="Пример ответа SentrixCore на !version" /></a>
 
 ## Кому доступно

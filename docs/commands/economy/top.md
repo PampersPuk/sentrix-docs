@@ -13,12 +13,6 @@ slug: /commands/economy/top
 !top [число до 10] [here]
 ```
 
-## Пример
-
-```text
-!top 5 here
-```
-
 ## Кому доступно
 
 Для всех

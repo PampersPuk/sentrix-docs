@@ -13,12 +13,6 @@ slug: /commands/access/trust
 !trust <add|del> <ник> [срок: 12h, 7d]
 ```
 
-## Пример
-
-```text
-!trust add viewer 7d
-```
-
 ## Кому доступно
 
 Модераторы и стример

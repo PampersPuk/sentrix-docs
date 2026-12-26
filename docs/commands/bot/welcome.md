@@ -13,12 +13,6 @@ slug: /commands/bot/welcome
 !welcome <канал>
 ```
 
-## Пример
-
-```text
-!welcome example_channel
-```
-
 ## Кому доступно
 
 Владелец бота

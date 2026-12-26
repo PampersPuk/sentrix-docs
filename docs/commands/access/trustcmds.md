@@ -13,12 +13,6 @@ slug: /commands/access/trustcmds
 !trustcmds
 ```
 
-## Пример
-
-```text
-!trustcmds
-```
-
 ## Кому доступно
 
 Модераторы и стример

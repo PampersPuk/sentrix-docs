@@ -13,12 +13,6 @@ slug: /commands/economy/roulette
 !roulette <ставка | all> [red|black|число 0–36]
 ```
 
-## Пример
-
-```text
-!roulette 100 red
-```
-
 ## Кому доступно
 
 Для всех

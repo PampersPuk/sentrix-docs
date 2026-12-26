@@ -13,12 +13,6 @@ slug: /commands/channel/emotes
 !emotes
 ```
 
-## Пример
-
-```text
-!emotes
-```
-
 ## Кому доступно
 
 Для всех

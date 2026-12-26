@@ -13,12 +13,6 @@ slug: /commands/channel/memes
 !memes | ask <вопрос> | add <ссылка> [название] | on|off | clear | skip
 ```
 
-## Пример
-
-```text
-!memes
-```
-
 ## Другие названия
 
 `!мемы, !meme, !мем`

@@ -13,12 +13,6 @@ slug: /commands/access/limits
 !limits [канал]
 ```
 
-## Пример
-
-```text
-!limits example_channel
-```
-
 ## Кому доступно
 
 Владелец бота

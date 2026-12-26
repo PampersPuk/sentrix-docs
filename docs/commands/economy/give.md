@@ -13,12 +13,6 @@ slug: /commands/economy/give
 !give <ник> <число | all> (также !pay, !передать)
 ```
 
-## Пример
-
-```text
-!give viewer 100
-```
-
 ## Другие названия
 
 `!pay, !передать`

@@ -13,12 +13,6 @@ slug: /commands/moderation/mgroup
 !mgroup <add|del> <название> | !mgroup <название> time [время1 время2 ...|default]
 ```
 
-## Пример
-
-```text
-!mgroup add реклама
-```
-
 ## Кому доступно
 
 Модераторы и стример

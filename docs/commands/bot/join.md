@@ -13,12 +13,6 @@ slug: /commands/bot/join
 !join <канал>
 ```
 
-## Пример
-
-```text
-!join example_channel
-```
-
 ## Кому доступно
 
 Владелец бота

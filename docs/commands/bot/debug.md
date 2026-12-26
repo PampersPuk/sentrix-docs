@@ -13,12 +13,6 @@ slug: /commands/bot/debug
 !debug [me | channel | last [N]]
 ```
 
-## Пример
-
-```text
-!debug me
-```
-
 ## Кому доступно
 
 Модераторы и стример

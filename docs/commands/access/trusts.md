@@ -13,12 +13,6 @@ slug: /commands/access/trusts
 !trusts
 ```
 
-## Пример
-
-```text
-!trusts
-```
-
 ## Кому доступно
 
 Модераторы и стример

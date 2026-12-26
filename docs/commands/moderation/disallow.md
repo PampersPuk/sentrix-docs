@@ -13,12 +13,6 @@ slug: /commands/moderation/disallow
 !disallow <ник> | !disallow
 ```
 
-## Пример
-
-```text
-!disallow viewer
-```
-
 ## Кому доступно
 
 Модераторы и стример

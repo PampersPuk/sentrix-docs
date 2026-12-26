@@ -13,12 +13,6 @@ slug: /commands/channel/ask
 !ask <группа|команда> add <вопрос / вопрос> | del <вопрос> | set <команда> | delete
 ```
 
-## Пример
-
-```text
-!ask discord add где дискорд / как зайти в discord
-```
-
 ## Кому доступно
 
 Модераторы и стример

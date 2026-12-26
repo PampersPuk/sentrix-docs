@@ -13,12 +13,6 @@ slug: /commands/economy/gamble
 !gamble <ставка | all>
 ```
 
-## Пример
-
-```text
-!gamble 50
-```
-
 ## Кому доступно
 
 Для всех

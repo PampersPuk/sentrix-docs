@@ -13,12 +13,6 @@ slug: /commands/moderation/mode
 !mode <calm|strict|lockdown|subs|emote> [время] | !mode off | !panic [время]
 ```
 
-## Пример
-
-```text
-!mode strict 15m
-```
-
 ## Другие названия
 
 `!panic`

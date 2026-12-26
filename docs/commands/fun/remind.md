@@ -13,12 +13,6 @@ slug: /commands/fun/remind
 !remind <ник|me> [in <время>] <текст>
 ```
 
-## Пример
-
-```text
-!remind me in 10m Проверить чат
-```
-
 ## Кому доступно
 
 Для всех

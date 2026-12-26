@@ -13,12 +13,6 @@ slug: /commands/stream/refreshchat
 !refreshchat <on|off>
 ```
 
-## Пример
-
-```text
-!refreshchat on
-```
-
 ## Кому доступно
 
 Модераторы и стример

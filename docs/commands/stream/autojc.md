@@ -13,12 +13,6 @@ slug: /commands/stream/autojc
 !autojc <on|off> | !autojc idle <on|off>
 ```
 
-## Пример
-
-```text
-!autojc idle on
-```
-
 ## Кому доступно
 
 Модераторы и стример

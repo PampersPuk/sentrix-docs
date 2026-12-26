@@ -13,12 +13,6 @@ slug: /commands/moderation/unbanall
 !unbanall
 ```
 
-## Пример
-
-```text
-!unbanall
-```
-
 ## Кому доступно
 
 Модераторы и стример

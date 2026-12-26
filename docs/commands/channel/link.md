@@ -17,10 +17,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## Пример
 
-```text
-!link discord Наш Discord: discord.gg/example
-```
-
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/link.jpg?v=2')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/link.jpg?v=2')} alt="Пример ответа SentrixCore на !link" /></a>
 
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/links.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/links.jpg')} alt="Пример ответа SentrixCore на !links" /></a>

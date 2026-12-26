@@ -13,12 +13,6 @@ slug: /commands/moderation/remove
 !remove <ник> [N] | ответом на сообщение: !remove
 ```
 
-## Пример
-
-```text
-!remove viewer 3
-```
-
 ## Другие названия
 
 `!rm`

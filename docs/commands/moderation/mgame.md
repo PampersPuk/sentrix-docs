@@ -13,12 +13,6 @@ slug: /commands/moderation/mgame
 !mgame <название категории> add <ещё одно название игры>
 ```
 
-## Пример
-
-```text
-!mgame Minecraft add Майнкрафт
-```
-
 ## Кому доступно
 
 Модераторы и стример

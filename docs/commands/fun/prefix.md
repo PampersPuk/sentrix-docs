@@ -13,12 +13,6 @@ slug: /commands/fun/prefix
 !prefix [add|del <символ>]
 ```
 
-## Пример
-
-```text
-!prefix add ?
-```
-
 ## Кому доступно
 
 Модераторы и стример

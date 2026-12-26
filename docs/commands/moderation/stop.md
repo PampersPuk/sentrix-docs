@@ -13,12 +13,6 @@ slug: /commands/moderation/stop
 !stop
 ```
 
-## Пример
-
-```text
-!stop
-```
-
 ## Кому доступно
 
 Модераторы и стример

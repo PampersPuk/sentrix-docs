@@ -13,12 +13,6 @@ slug: /commands/channel/sr
 !sr [queue] | on|off | reward <цена> | skip | pause | play | vol <0-100> | add <ссылка> | del <№|ник> | top <№|ник> | clear | link | max <N> | user <N> | time <мин> | announce <on|off>; !song
 ```
 
-## Пример
-
-```text
-!sr queue
-```
-
 ## Другие названия
 
 `!music, !музыка, !song, !трек`

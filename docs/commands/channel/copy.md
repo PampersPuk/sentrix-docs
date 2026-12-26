@@ -13,12 +13,6 @@ slug: /commands/channel/copy
 !copy <команды и категории через пробел> from <логин канала>
 ```
 
-## Пример
-
-```text
-!copy all from example_channel
-```
-
 ## Кому доступно
 
 Модераторы и стример

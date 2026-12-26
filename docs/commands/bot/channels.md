@@ -13,12 +13,6 @@ slug: /commands/bot/channels
 !channels
 ```
 
-## Пример
-
-```text
-!channels
-```
-
 ## Кому доступно
 
 Владелец бота

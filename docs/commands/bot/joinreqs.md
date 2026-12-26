@@ -13,12 +13,6 @@ slug: /commands/bot/joinreqs
 !joinreqs
 ```
 
-## Пример
-
-```text
-!joinreqs
-```
-
 ## Другие названия
 
 `!заявки`

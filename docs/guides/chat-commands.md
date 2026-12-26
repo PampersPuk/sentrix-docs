@@ -13,7 +13,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Придумайте короткое название и укажите ответ, который бот должен отправлять в чат.
 
 ```text
-!link discord Наш Discord: discord.gg/example
+!link <название> <текст>
 ```
 
 После создания зрители смогут вызвать команду по её названию.
@@ -33,20 +33,20 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 Алиас позволяет вызывать одну и ту же команду по нескольким именам.
 
 ```text
-!alias discord add dc
+!alias <команда> add <алиас>
 ```
 
-В этом примере `dc` становится дополнительным названием команды `discord`.
+Алиас становится дополнительным названием указанной команды.
 
 ## Ограничить доступ
 
 Если команда предназначена только модераторам, настройте её доступ.
 
 ```text
-!private discord on
+!private <команда> <on|off>
 ```
 
-Вернуть обычный доступ можно с помощью `!private discord off`.
+Вернуть обычный доступ можно с помощью `!private <команда> off`.
 
 :::note Доступ
 Создание, удаление и изменение команд доступно стримеру и модераторам с соответствующими правами.
@@ -55,7 +55,7 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ## Удалить команду
 
 ```text
-!del discord
+!del <команда>
 ```
 
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/del.jpg?v=2')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/del.jpg?v=2')} alt="Удаление команды !тг" /></a>

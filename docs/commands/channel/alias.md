@@ -13,12 +13,6 @@ slug: /commands/channel/alias
 !alias <команда> <add|del> <элиасы через пробел>
 ```
 
-## Пример
-
-```text
-!alias discord add dc
-```
-
 ## Другие названия
 
 `!aliases`

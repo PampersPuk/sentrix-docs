@@ -13,12 +13,6 @@ slug: /commands/stream/steamid
 !steamid <steam id, 17 цифр>
 ```
 
-## Пример
-
-```text
-!steamid 76561198000000000
-```
-
 ## Кому доступно
 
 Модераторы и стример

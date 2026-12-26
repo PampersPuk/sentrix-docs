@@ -13,12 +13,6 @@ slug: /commands/channel/tgunlink
 !tgunlink
 ```
 
-## Пример
-
-```text
-!tgunlink
-```
-
 ## Кому доступно
 
 Модераторы и стример

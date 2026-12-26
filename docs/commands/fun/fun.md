@@ -13,12 +13,6 @@ slug: /commands/fun/fun
 !fun <on|off>
 ```
 
-## Пример
-
-```text
-!fun on
-```
-
 ## Кому доступно
 
 Модераторы и стример

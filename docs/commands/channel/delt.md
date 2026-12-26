@@ -13,12 +13,6 @@ slug: /commands/channel/delt
 !delt <команда>
 ```
 
-## Пример
-
-```text
-!delt discord
-```
-
 ## Кому доступно
 
 Модераторы и стример

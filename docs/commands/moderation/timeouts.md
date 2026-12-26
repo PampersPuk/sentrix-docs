@@ -13,12 +13,6 @@ slug: /commands/moderation/timeouts
 !timeouts <длительности через пробел> | base <1.0–5.0> rate <0.0–1.0>
 ```
 
-## Пример
-
-```text
-!timeouts
-```
-
 ## Кому доступно
 
 Модераторы и стример

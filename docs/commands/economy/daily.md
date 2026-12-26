@@ -13,12 +13,6 @@ slug: /commands/economy/daily
 !daily
 ```
 
-## Пример
-
-```text
-!daily
-```
-
 ## Кому доступно
 
 Для всех

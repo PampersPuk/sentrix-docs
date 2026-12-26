@@ -13,12 +13,6 @@ slug: /commands/stream/g
 !g <название категории или элиас>
 ```
 
-## Пример
-
-```text
-!g Minecraft
-```
-
 ## Другие названия
 
 `!game, !category`

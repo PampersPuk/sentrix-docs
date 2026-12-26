@@ -13,12 +13,6 @@ slug: /commands/moderation/modlog
 !modlog [ник] [N]
 ```
 
-## Пример
-
-```text
-!modlog viewer 5
-```
-
 ## Кому доступно
 
 Модераторы и стример

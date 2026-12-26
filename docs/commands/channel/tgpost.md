@@ -13,12 +13,6 @@ slug: /commands/channel/tgpost
 !tgpost <on|off|test|status> | !tgpost preview <on|off> | !tgpost text <текст|reset>
 ```
 
-## Пример
-
-```text
-!tgpost status
-```
-
 ## Кому доступно
 
 Модераторы и стример (с доступом)

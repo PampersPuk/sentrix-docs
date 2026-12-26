@@ -13,12 +13,6 @@ slug: /commands/moderation/bwords
 !bwords | !mwords
 ```
 
-## Пример
-
-```text
-!bwords
-```
-
 ## Другие названия
 
 `!mwords`

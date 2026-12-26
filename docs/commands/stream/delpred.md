@@ -13,12 +13,6 @@ slug: /commands/stream/delpred
 !delpred
 ```
 
-## Пример
-
-```text
-!delpred
-```
-
 ## Кому доступно
 
 Модераторы и стример

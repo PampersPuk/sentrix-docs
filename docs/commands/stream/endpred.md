@@ -13,12 +13,6 @@ slug: /commands/stream/endpred
 !endpred <номер варианта>
 ```
 
-## Пример
-
-```text
-!endpred 1
-```
-
 ## Кому доступно
 
 Модераторы и стример

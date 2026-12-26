@@ -13,12 +13,6 @@ slug: /commands/channel/tglink
 !tglink <код>
 ```
 
-## Пример
-
-```text
-!tglink КОД_ИЗ_TELEGRAM
-```
-
 ## Кому доступно
 
 Модераторы и стример

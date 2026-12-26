@@ -14,7 +14,7 @@ slug: /guides/variables
 ## Создать команду с переменной
 
 ```text
-!link привет Привет, {sender}!
+!link <название> <текст с {sender}>
 ```
 
 Когда зритель вызовет созданную команду, SentrixCore подставит имя отправителя вместо `{sender}`.
@@ -36,10 +36,10 @@ slug: /guides/variables
 
 Существуют и другие переменные: `accountage`, `chatter`, `commands`, `countdown`, `countup`, `emote`, `fromindex`, `index`, `math`, `pick`, `subcount`.
 
-## Пример с аргументом
+## Использовать аргумент
 
 ```text
-!link эхо Вы написали: {query}
+!link <название> <текст с {query}>
 ```
 
 После вызова команды с текстом бот использует переданный аргумент для `{query}`.

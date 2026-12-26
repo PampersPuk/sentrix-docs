@@ -23,7 +23,7 @@ https://api.nightsentinel.ru/auth/streamer
 Откройте справку конкретной команды, чтобы увидеть её назначение.
 
 ```text
-!help timer
+!help <команда>
 ```
 
 ## Связать Telegram
@@ -31,7 +31,7 @@ https://api.nightsentinel.ru/auth/streamer
 Если у вас есть код привязки, используйте соответствующую команду на платформе.
 
 ```text
-!tglink
+!tglink <код>
 ```
 
 :::warning Проверьте перед использованием

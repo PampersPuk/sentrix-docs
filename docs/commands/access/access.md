@@ -13,12 +13,6 @@ slug: /commands/access/access
 !access <autog|mg|tg|auc|music|all> [канал|all] <on|off>
 ```
 
-## Пример
-
-```text
-!access autog example_channel on
-```
-
 ## Кому доступно
 
 Владелец бота

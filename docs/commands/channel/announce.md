@@ -13,12 +13,6 @@ slug: /commands/channel/announce
 !announce <команда> <цвет> | !announce <цвет>
 ```
 
-## Пример
-
-```text
-!announce discord purple
-```
-
 ## Кому доступно
 
 Модераторы и стример

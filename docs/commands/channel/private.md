@@ -13,12 +13,6 @@ slug: /commands/channel/private
 !private <команда> <on|off> | !private <on|off>
 ```
 
-## Пример
-
-```text
-!private discord on
-```
-
 ## Кому доступно
 
 Модераторы и стример

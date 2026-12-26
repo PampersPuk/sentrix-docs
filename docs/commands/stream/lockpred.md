@@ -13,12 +13,6 @@ slug: /commands/stream/lockpred
 !lockpred
 ```
 
-## Пример
-
-```text
-!lockpred
-```
-
 ## Кому доступно
 
 Модераторы и стример

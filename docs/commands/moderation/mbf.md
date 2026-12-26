@@ -13,12 +13,6 @@ slug: /commands/moderation/mbf
 !mbf
 ```
 
-## Пример
-
-```text
-!mbf
-```
-
 ## Кому доступно
 
 Модераторы и стример

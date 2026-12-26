@@ -13,12 +13,6 @@ slug: /commands/stream/unvips
 !unvips [ник]
 ```
 
-## Пример
-
-```text
-!unvips
-```
-
 ## Кому доступно
 
 Модераторы и стример

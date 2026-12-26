@@ -13,12 +13,6 @@ slug: /commands/channel/timer
 !timer <команда> <интервал в минутах> <кол-во сообщений бота> | <on|off> | <a|noa> | <online|always>
 ```
 
-## Пример
-
-```text
-!timer discord 15 1
-```
-
 ## Кому доступно
 
 Модераторы и стример

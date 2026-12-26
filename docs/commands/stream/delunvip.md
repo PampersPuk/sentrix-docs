@@ -13,12 +13,6 @@ slug: /commands/stream/delunvip
 !delunvip <ник>
 ```
 
-## Пример
-
-```text
-!delunvip viewer
-```
-
 ## Кому доступно
 
 Модераторы и стример

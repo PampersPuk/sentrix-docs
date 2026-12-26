@@ -13,12 +13,6 @@ slug: /commands/fun/afk
 !afk [причина] | $afk [причина] (также gn, brb, work, food, study, lurk, shower, play, nap, walk)
 ```
 
-## Пример
-
-```text
-!afk Вернусь через 10 минут
-```
-
 ## Другие названия
 
 `!gn, !brb, !work, !food, !study, !lurk, !shower, !play, !nap, !walk`

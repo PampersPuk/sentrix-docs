@@ -13,12 +13,6 @@ slug: /commands/stream/discordid
 !discordid <Discord ID, 17–20 цифр> | !discordid off
 ```
 
-## Пример
-
-```text
-!discordid off
-```
-
 ## Кому доступно
 
 Модераторы и стример

@@ -13,12 +13,6 @@ slug: /commands/economy/cost
 !cost <команда> <цена | 0>
 ```
 
-## Пример
-
-```text
-!cost discord 50
-```
-
 ## Кому доступно
 
 Модераторы и стример

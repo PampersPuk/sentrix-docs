@@ -17,11 +17,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## Пример
 
-```text
-!statuspred
-```
-
-
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/statuspred.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/statuspred.jpg')} alt="Пример ответа SentrixCore на !statuspred" /></a>
 
 ## Кому доступно

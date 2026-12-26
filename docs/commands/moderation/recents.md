@@ -13,12 +13,6 @@ slug: /commands/moderation/recents
 !recents
 ```
 
-## Пример
-
-```text
-!recents
-```
-
 ## Кому доступно
 
 Модераторы и стример

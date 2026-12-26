@@ -13,12 +13,6 @@ slug: /commands/access/copyset
 !copyset <link|alias|bw|mw|mg|af|ask|all> from <канал> [to <канал>] [replace]
 ```
 
-## Пример
-
-```text
-!copyset bw from example_channel
-```
-
 ## Кому доступно
 
 Владелец бота

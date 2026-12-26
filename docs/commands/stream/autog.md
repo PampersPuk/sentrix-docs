@@ -13,12 +13,6 @@ slug: /commands/stream/autog
 !autog <on|off|status> | !autog map <название в Steam/Discord> = <категория трансляции> | !autog unmap <название>
 ```
 
-## Пример
-
-```text
-!autog status
-```
-
 ## Кому доступно
 
 Модераторы и стример

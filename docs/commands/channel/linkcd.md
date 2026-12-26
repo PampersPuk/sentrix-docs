@@ -13,12 +13,6 @@ slug: /commands/channel/linkcd
 !linkcd <команда> <личный кд> <общий кд>
 ```
 
-## Пример
-
-```text
-!linkcd discord 10 30
-```
-
 ## Кому доступно
 
 Модераторы и стример

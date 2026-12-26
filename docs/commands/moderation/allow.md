@@ -13,12 +13,6 @@ slug: /commands/moderation/allow
 !allow <ник> <время> | !allow <время>
 ```
 
-## Пример
-
-```text
-!allow viewer 10m
-```
-
 ## Кому доступно
 
 Модераторы и стример

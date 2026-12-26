@@ -17,11 +17,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 
 ## Пример
 
-```text
-!ping
-```
-
-
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/ping.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/ping.jpg')} alt="Пример ответа SentrixCore на !ping" /></a>
 
 ## Кому доступно

@@ -13,12 +13,6 @@ slug: /commands/moderation/mgwords
 !mgwords
 ```
 
-## Пример
-
-```text
-!mgwords
-```
-
 ## Кому доступно
 
 Модераторы и стример

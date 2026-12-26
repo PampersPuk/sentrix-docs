@@ -13,12 +13,6 @@ slug: /commands/access/editor
 !editor <add|del> <ник>
 ```
 
-## Пример
-
-```text
-!editor add viewer
-```
-
 ## Кому доступно
 
 Модераторы и стример

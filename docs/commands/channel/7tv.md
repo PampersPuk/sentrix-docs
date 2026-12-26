@@ -13,12 +13,6 @@ slug: /commands/channel/7tv
 !7tv <смайл> | !7add <ссылка|название> [имя] | !7del <имя> | !7rename <старое> <новое> | !7sets | !7set <набор|№> | !7newset <набор> | !7copy <канал> [merge]
 ```
 
-## Пример
-
-```text
-!7tv Kappa
-```
-
 ## Другие названия
 
 `!7add, !7del, !7rename, !7sets, !7set, !7newset, !7copy, !7find`

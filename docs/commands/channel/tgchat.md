@@ -13,12 +13,6 @@ slug: /commands/channel/tgchat
 !tgchat [канал] <@имя_канала|https://t.me/имя|ID|off>
 ```
 
-## Пример
-
-```text
-!tgchat @channel_name
-```
-
 ## Кому доступно
 
 Модераторы и стример
