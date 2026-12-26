@@ -40,8 +40,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !timer <команда> <online|always>
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-timer-always.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-timer-always.svg')} alt="Демонстрационный пример: !timer тг always" /></a>
-
 ## Удалить таймер
 
 Используйте команду удаления таймера с именем сохранённой команды.

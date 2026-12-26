@@ -38,8 +38,6 @@ https://api.nightsentinel.ru/auth/streamer
 !tglink <код>
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-tglink.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-tglink.svg')} alt="Демонстрационный пример команды !tglink" /></a>
-
 :::warning Проверьте перед использованием
 Не публикуйте коды привязки и токены доступа в общем чате.
 :::

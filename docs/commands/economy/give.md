@@ -5,8 +5,6 @@ sidebar_label: "!give — Передать свои баллы другому п
 slug: /commands/economy/give
 ---
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
-
 Передать свои баллы другому пользователю.
 
 ## Как использовать
@@ -14,10 +12,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !give <ник> <число | all> (также !pay, !передать)
 ```
-
-## Пример
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-give.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-give.svg')} alt="Демонстрационный пример команды !give" /></a>
 
 ## Другие названия
 

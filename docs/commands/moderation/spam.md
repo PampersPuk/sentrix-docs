@@ -5,8 +5,6 @@ sidebar_label: "!spam — Отправить текст указанное чи�
 slug: /commands/moderation/spam
 ---
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
-
 Отправить текст указанное число раз (до 15).
 
 ## Как использовать
@@ -14,10 +12,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !spam <число> <текст>
 ```
-
-## Пример
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-spam.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-spam.svg')} alt="Демонстрационный пример команды !spam" /></a>
 
 ## Кому доступно
 

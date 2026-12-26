@@ -5,8 +5,6 @@ slug: /feedback
 description: Как предложить функцию или сообщить об ошибке SentrixCore.
 ---
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
-
 # Идеи и ошибки
 
 Помочь развитию SentrixCore можно прямо в чате через команды обратной связи.
@@ -19,8 +17,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !idea <текст идеи>
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-idea.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-idea.svg')} alt="Демонстрационный пример команды !idea" /></a>
-
 Поддерживается также команда `!идея`.
 
 ## Сообщить об ошибке
@@ -30,8 +26,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !bug <что случилось, какая команда, что ожидали>
 ```
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-bug.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-bug.svg')} alt="Демонстрационный пример команды !bug" /></a>
 
 Можно воспользоваться общей командой:
 

@@ -5,8 +5,6 @@ sidebar_label: "!mgame — Автоматически создаёт групп�
 slug: /commands/moderation/mgame
 ---
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
-
 Автоматически создаёт группу мутфраз для игры.
 
 ## Как использовать
@@ -14,10 +12,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !mgame <название категории> add <ещё одно название игры>
 ```
-
-## Пример
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-mgame.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-mgame.svg')} alt="Демонстрационный пример команды !mgame" /></a>
 
 ## Кому доступно
 

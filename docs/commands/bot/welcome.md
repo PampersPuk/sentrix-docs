@@ -5,8 +5,6 @@ sidebar_label: "!welcome — Отправить приветствие бота 
 slug: /commands/bot/welcome
 ---
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
-
 Отправить приветствие бота в подключённый канал.
 
 ## Как использовать
@@ -14,10 +12,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !welcome <канал>
 ```
-
-## Пример
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-welcome.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-welcome.svg')} alt="Демонстрационный пример команды !welcome" /></a>
 
 ## Кому доступно
 

@@ -3,8 +3,6 @@ title: Опросы
 slug: /guides/polls
 ---
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
-
 Опрос помогает быстро узнать мнение зрителей во время трансляции.
 
 
@@ -17,8 +15,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !poll <длительность> <заголовок> / <вариант> / <вариант>
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-poll.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-poll.svg')} alt="Демонстрационный пример команды !poll" /></a>
-
 Если время не указано, используется 60 секунд; варианты по умолчанию — «Да» и «Нет».
 
 :::tip Подсказка
@@ -30,8 +26,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !delpoll
 ```
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-delpoll.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-delpoll.svg')} alt="Демонстрационный пример команды !delpoll" /></a>
 
 :::note Доступ
 Создавать и завершать опросы могут модераторы и стример при наличии нужных прав на платформе.

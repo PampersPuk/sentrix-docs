@@ -5,8 +5,6 @@ sidebar_label: "!discordid — Указать Discord ID стримера: ав�
 slug: /commands/stream/discordid
 ---
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
-
 Указать Discord ID стримера: автосмена категории возьмёт игру из статуса «Играет в…» в Discord. Нужен Discord-бот на общем сервере (DISCORD_BOT_TOKEN).
 
 ## Как использовать
@@ -14,10 +12,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !discordid <Discord ID, 17–20 цифр> | !discordid off
 ```
-
-## Пример
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-discordid.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-discordid.svg')} alt="Демонстрационный пример команды !discordid" /></a>
 
 ## Кому доступно
 

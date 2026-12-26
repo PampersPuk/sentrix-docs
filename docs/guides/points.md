@@ -35,8 +35,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !top [число до 10] here
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-top.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-top.svg')} alt="Демонстрационный пример команды !top" /></a>
-
 Своё место можно узнать через `!rank`.
 
 <a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/rank.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/rank.jpg')} alt="Пример ответа SentrixCore на !rank" /></a>
@@ -47,8 +45,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !daily
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-daily.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-daily.svg')} alt="Демонстрационный пример команды !daily" /></a>
-
 Бонус доступен, если он включён в настройках канала. Повторное получение возможно через 20 часов.
 
 ## Передать баллы
@@ -56,8 +52,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !give <ник> <число | all>
 ```
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-give.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-give.svg')} alt="Демонстрационный пример команды !give" /></a>
 
 Команда переводит часть ваших баллов другому пользователю.
 
@@ -67,8 +61,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !gamble <ставка | all>
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-gamble.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-gamble.svg')} alt="Демонстрационный пример команды !gamble" /></a>
-
 Другие варианты — `!slots`, `!roulette` и `!duel`. Результат может быть как выигрышным, так и проигрышным.
 
 ## Настройки для стримера
@@ -76,8 +68,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !economy <on|off>
 ```
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-economy-on.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-economy-on.svg')} alt="Демонстрационный пример: !economy on" /></a>
 
 Управление начислениями, ежедневным бонусом и доступностью системы баллов выполняется через `!economy`. Некоторые действия могут требовать дополнительных прав.
 

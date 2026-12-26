@@ -19,8 +19,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !af on
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-on.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-on.svg')} alt="Демонстрационный пример: !af on" /></a>
-
 Чтобы выключить фильтр, используйте `!af off`. Проверить активные настройки можно через `!af status`.
 
 ## Выбрать уровень проверки
@@ -28,8 +26,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !af mode <1|2|3>
 ```
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-mode.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-mode.svg')} alt="Демонстрационный пример: !af mode 2" /></a>
 
 - Режим **1** отслеживает частоту отправки и повторы.
 - Режим **2** дополнительно проверяет CAPS и ссылки.
@@ -49,17 +45,11 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !af repeat <повторы> <секунды>
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-rate.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-rate.svg')} alt="Демонстрационный пример: !af limit 5 10" /></a>
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-repeat.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-repeat.svg')} alt="Демонстрационный пример: !af repeat 3 20" /></a>
-
 ## Задать длительность блокировки
 
 ```text
 !af timeout <секунды>
 ```
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-timeout.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-timeout.svg')} alt="Демонстрационный пример: !af timeout 60" /></a>
 
 После обнаружения нарушения бот применяет настроенное временное ограничение. Актуальные лимиты можно посмотреть через `!timeouts`.
 
@@ -72,10 +62,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 !af word add <слово>
 ```
 
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-links.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-links.svg')} alt="Демонстрационный пример: !af links on" /></a>
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-word.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-word.svg')} alt="Демонстрационный пример: !af word add спам_фраза" /></a>
-
 Эти проверки действуют в соответствующих режимах антифлуда. Отдельное слово можно удалить через `!af word del <слово>`.
 
 ## Включать фильтр только во время эфира
@@ -83,8 +69,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 ```text
 !af online
 ```
-
-<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-af-online.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-af-online.svg')} alt="Демонстрационный пример: !af online" /></a>
 
 Для постоянной защиты используется `!af always`.
 
