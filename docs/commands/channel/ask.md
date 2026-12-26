@@ -5,6 +5,8 @@ sidebar_label: "!ask — Автоответ: когда зритель пише�
 slug: /commands/channel/ask
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Автоответ: когда зритель пишет вопрос из группы, бот отвечает текстом команды. Если группа называется как существующая команда, привязка не нужна: !ask сервер add что за сервер. Можно привязать другую: !ask &lt;группа&gt; set &lt;команда&gt;. В вопросе: * — любой текст (*сервер*, что за *), регулярка — как в банвордах: re:сервер\|ip (или regex:…, рег:…, r'…'), до 300 символов; (как\|где) зайти, [же], ?, \{слова в любом порядке\} — упрощённые шаблоны. Точная фраза приоритетнее шаблона; несколько вопросов — через /. Без аргументов !ask покажет список групп.
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/channel/ask
 ```text
 !ask <группа|команда> add <вопрос / вопрос> | del <вопрос> | set <команда> | delete
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-ask.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-ask.svg')} alt="Демонстрационный пример команды !ask" /></a>
 
 ## Кому доступно
 

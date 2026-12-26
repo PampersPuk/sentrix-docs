@@ -5,6 +5,8 @@ sidebar_label: "!limits — Показать текущие лимиты кан�
 slug: /commands/access/limits
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Показать текущие лимиты канала.
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/access/limits
 ```text
 !limits [канал]
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-limits.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-limits.svg')} alt="Демонстрационный пример команды !limits" /></a>
 
 ## Кому доступно
 

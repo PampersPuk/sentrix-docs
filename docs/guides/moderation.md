@@ -4,6 +4,8 @@ sidebar_label: Защита чата
 slug: /guides/moderation
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Используйте режимы защиты, чтобы быстро ограничивать нарушения в чате и возвращать настройки после указанного времени.
 
 
@@ -19,6 +21,8 @@ slug: /guides/moderation
 !mode <режим> [время]
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-mode.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-mode.svg')} alt="Демонстрационный пример команды !mode" /></a>
+
 Доступно модераторам и стримеру при наличии у бота нужных прав.
 
 ## Выбрать режим {#settings}
@@ -29,6 +33,8 @@ slug: /guides/moderation
 !mode <calm|strict|lockdown|subs|emote> [время]
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-mode-lockdown.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-mode-lockdown.svg')} alt="Демонстрационный пример: !mode lockdown 10m" /></a>
+
 `!panic [время]` — быстрый режим защиты; !mode off — завершение режима.
 
 ## Проверить доступ
@@ -38,6 +44,8 @@ slug: /guides/moderation
 ```text
 !help mode
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-help-mode.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-help-mode.svg')} alt="Демонстрационный пример: !help mode" /></a>
 
 В справочнике ниже доступны остальные команды модерации и точный синтаксис.
 

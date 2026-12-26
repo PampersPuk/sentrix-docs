@@ -5,6 +5,8 @@ sidebar_label: "!mgword — Добавить или удалить мутфра�
 slug: /commands/moderation/mgword
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Добавить или удалить мутфразы в группе: несколько фраз через пробел. Фраза из нескольких слов — через \|.
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/moderation/mgword
 ```text
 !mgword <группа> <add|del> <фраза1 фраза2 ...>
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-mgword.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-mgword.svg')} alt="Демонстрационный пример команды !mgword" /></a>
 
 ## Кому доступно
 

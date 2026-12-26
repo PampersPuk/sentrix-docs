@@ -3,6 +3,8 @@ title: Развлечения
 slug: /guides/entertainment
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Команды для взаимодействия со зрителями: случайные ответы, броски кубика и выбор вариантов.
 
 
@@ -13,11 +15,15 @@ slug: /guides/entertainment
 !roll [N | NdM]
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-roll.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-roll.svg')} alt="Демонстрационный пример команды !roll" /></a>
+
 ## Выбрать вариант
 
 ```text
 !choose <вариант | вариант | вариант>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-choose.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-choose.svg')} alt="Демонстрационный пример команды !choose" /></a>
 
 ## Подбросить монетку
 
@@ -25,11 +31,15 @@ slug: /guides/entertainment
 !coin
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-coin.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-coin.svg')} alt="Демонстрационный пример команды !coin" /></a>
+
 ## Напоминание
 
 ```text
 !remind <ник|me> [in <время>] <текст>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-remind.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-remind.svg')} alt="Демонстрационный пример команды !remind" /></a>
 
 :::tip Ещё команды
 Полный список доступен в [справочнике развлечений](/docs/commands/fun).

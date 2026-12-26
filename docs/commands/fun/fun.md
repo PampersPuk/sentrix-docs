@@ -5,6 +5,8 @@ sidebar_label: "!fun — Включить или выключить AFK-стат
 slug: /commands/fun/fun
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Включить или выключить AFK-статусы на канале.
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/fun/fun
 ```text
 !fun <on|off>
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-fun.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-fun.svg')} alt="Демонстрационный пример команды !fun" /></a>
 
 ## Кому доступно
 

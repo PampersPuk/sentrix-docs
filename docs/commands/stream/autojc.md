@@ -5,6 +5,8 @@ sidebar_label: "!autojc — Категория «Just Chatting»: !autojc on —
 slug: /commands/stream/autojc
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Категория «Just Chatting»: !autojc on — когда стрим закончится; !autojc idle on — когда во время стрима игру закрыли (в Steam/Discord больше нет игры, через ~3 минуты). Доступно там же, где автосмена категории (разрешает владелец бота).
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/stream/autojc
 ```text
 !autojc <on|off> | !autojc idle <on|off>
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-autojc.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-autojc.svg')} alt="Демонстрационный пример команды !autojc" /></a>
 
 ## Кому доступно
 

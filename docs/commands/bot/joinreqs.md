@@ -5,6 +5,8 @@ sidebar_label: "!joinreqs — Показать ожидающие заявки �
 slug: /commands/bot/joinreqs
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Показать ожидающие заявки на подключение каналов.
 
 ## Как использовать
@@ -12,6 +14,10 @@ slug: /commands/bot/joinreqs
 ```text
 !joinreqs
 ```
+
+## Пример
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-joinreqs.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-joinreqs.svg')} alt="Демонстрационный пример команды !joinreqs" /></a>
 
 ## Другие названия
 

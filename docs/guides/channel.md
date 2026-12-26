@@ -4,6 +4,8 @@ sidebar_label: Свои команды
 slug: /guides/channel
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 Создавайте собственные команды, назначайте альтернативные названия и управляйте их доступностью.
 
 
@@ -19,6 +21,8 @@ slug: /guides/channel
 !link <название> <текст>
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/link.jpg?v=2')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/link.jpg?v=2')} alt="Пример ответа SentrixCore на !link" /></a>
+
 Пользователь вызывает сохранённую команду по её названию.
 
 ## Добавить короткое имя
@@ -28,6 +32,8 @@ slug: /guides/channel
 ```text
 !alias <команда> add <алиас>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/alias.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/alias.jpg')} alt="Пример ответа SentrixCore на !alias" /></a>
 
 Удалить алиас можно через `!alias <команда> del <алиас>`.
 
@@ -39,6 +45,10 @@ slug: /guides/channel
 !private <команда> <on|off>
 ```
 
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/private.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/private.jpg')} alt="Пример ответа SentrixCore на !private" /></a>
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/offline.jpg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/offline.jpg')} alt="Пример ответа SentrixCore на !offline" /></a>
+
 `!offline <команда> on` — команда работает только офлайн.
 
 ## Удалить команду
@@ -48,6 +58,8 @@ slug: /guides/channel
 ```text
 !del <команда>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/del.jpg?v=2')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/del.jpg?v=2')} alt="Пример ответа SentrixCore на !del" /></a>
 
 Перед удалением проверьте название — это действие меняет настройки канала.
 

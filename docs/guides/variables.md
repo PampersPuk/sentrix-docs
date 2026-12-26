@@ -4,6 +4,8 @@ sidebar_label: Переменные команд
 slug: /guides/variables
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl';
+
 В собственных командах можно подставлять данные о пользователе, канале и трансляции. Такие вставки называются переменными.
 
 
@@ -16,6 +18,8 @@ slug: /guides/variables
 ```text
 !link <название> <текст с {sender}>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-variable-sender.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-variable-sender.svg')} alt="Демонстрационный пример: !link привет Привет, {sender}!" /></a>
 
 Когда зритель вызовет созданную команду, SentrixCore подставит имя отправителя вместо `{sender}`.
 
@@ -41,6 +45,8 @@ slug: /guides/variables
 ```text
 !link <название> <текст с {query}>
 ```
+
+<a className="sentrix-chat-example-link" href={useBaseUrl('/img/examples/demo-guide-variable-query.svg')} target="_blank" rel="noopener noreferrer"><img className="sentrix-chat-example" src={useBaseUrl('/img/examples/demo-guide-variable-query.svg')} alt="Демонстрационный пример: !link эхо Вы написали: {query}" /></a>
 
 После вызова команды с текстом бот использует переданный аргумент для `{query}`.
 
